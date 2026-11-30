@@ -1,0 +1,74 @@
+{
+  "company": "Supply, 1",
+  "brand": "Supply, 1",
+  "report_date": "2026-11-30",
+  "slug": "supply-1-4dee6bb0",
+  "folder_name": "Supply, 1 - November 30, 2026",
+  "names": {
+    "base": "[AUDIT]-Supply, 1 - XP Strategy",
+    "html": "[AUDIT]-Supply, 1 - XP Strategy.html",
+    "account_sheet": "[AUDIT]-Supply, 1 - XP Strategy - Account Data.xlsx",
+    "ppc_workbook": "[AUDIT]-Supply, 1 - XP Strategy - PPC Audit.xlsx",
+    "notes_template": "[NOTES]-Supply, 1 - XP Strategy.xlsx",
+    "drive_folder": "Supply, 1 - November 30, 2026"
+  },
+  "marketplace": "US",
+  "window": "Last 30 Days (2026-10-31 to 2026-11-30)",
+  "data_source": "Third-party market and keyword data (no seller data)",
+  "updated": "2026-11-30T20:47:32+00:00",
+  "items": [
+    {
+      "key": "amazon_listing",
+      "label": "Best Seller Listing",
+      "url": "https://www.amazon.com/dp/B0GT66Q3YJ",
+      "group": "client"
+    },
+    {
+      "key": "storefront",
+      "label": "Amazon storefront",
+      "url": "https://www.amazon.com/s?me=A3M9UF8WNGKX1D&marketplaceID=ATVPDKIKX0DER",
+      "group": "client"
+    },
+    {
+      "key": "website",
+      "label": "Website / Shopify",
+      "url": null,
+      "group": "client"
+    },
+    {
+      "key": "ppc_sheet",
+      "label": "Data Source",
+      "url": null,
+      "group": "client"
+    },
+    {
+      "key": "seller_central",
+      "label": "Seller Central",
+      "url": "https://sellercentral.amazon.com/home",
+      "group": "team"
+    },
+    {
+      "key": "ads_console",
+      "label": "Ads console",
+      "url": "https://advertising.amazon.com/cm/campaigns",
+      "group": "team"
+    },
+    {
+      "key": "drive_folder",
+      "label": "Drive folder",
+      "url": null,
+      "group": "team"
+    }
+  ],
+  "client_files": [],
+  "account_sheet": null,
+  "sheet_tabs": {},
+  "pages": [
+    {
+      "key": "category",
+      "label": "Category Scorecard",
+      "file": "category.html"
+    }
+  ],
+  "hub_url": "https://xpstrategy.github.io/Prospect-Audits/accounts/supply-1-4dee6bb0/"
+}
