@@ -15,7 +15,7 @@
   "marketplace": "US",
   "window": "Last 30 Days (2026-10-25 to 2026-11-23)",
   "data_source": "Amazon Seller Central and Amazon Ads exports",
-  "updated": "2026-11-30T13:04:54+00:00",
+  "updated": "2026-11-30T13:05:38+00:00",
   "items": [
     {
       "key": "amazon_listing",
@@ -56,7 +56,7 @@
     {
       "key": "drive_folder",
       "label": "Drive folder",
-      "url": null,
+      "url": "https://drive.google.com/drive/folders/13xjOzWDNbITd35KO58YGysswl9JxdKgY",
       "group": "team"
     }
   ],
