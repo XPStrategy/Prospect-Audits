@@ -15,7 +15,7 @@
   "marketplace": "US",
   "window": "Last 30 Days (2026-10-25 to 2026-11-23)",
   "data_source": "Amazon Seller Central and Amazon Ads exports",
-  "updated": "2026-11-30T13:26:43+00:00",
+  "updated": "2026-11-30T13:31:17+00:00",
   "items": [
     {
       "key": "amazon_listing",
@@ -26,13 +26,13 @@
     {
       "key": "storefront",
       "label": "Amazon storefront",
-      "url": null,
+      "url": "https://www.amazon.com/stores/ASCraftedProducts/page/6AF9EF83-F459-4597-B337-6E7F974DA6F6",
       "group": "client"
     },
     {
       "key": "website",
       "label": "Website / Shopify",
-      "url": null,
+      "url": "https://www.guitarstorage.com/",
       "group": "client"
     },
     {
