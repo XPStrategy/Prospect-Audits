@@ -377,6 +377,10 @@ a.vd-a:not([href]) { color: #666666; font-weight: 500; cursor: default; text-dec
     var list = [{file: 'index.html', href: './', label: 'Home'}].concat(
       L.pages.map(function(p){ return {file: p.file, href: p.file, label: p.label}; }));
     var h = '<span class="lb-h lb-h2">Pages</span>';
+    var all = document.body.classList.contains('team');
+    try { if (/\/hub\/(index\.html)?$/.test(new URL(document.referrer).pathname)) sessionStorage.setItem('xpAllAudits', '1');
+          if (sessionStorage.getItem('xpAllAudits') === '1') all = true; } catch (e) {}
+    if (all) h += '<a class="lk lk-page" href="../../hub/">&larr; All audits</a>';
     list.forEach(function(it){
       var t = document.createElement('span'); t.textContent = it.label; var lab = t.innerHTML;
       h += (it.file === here) ? '<span class="lk lk-here">' + lab + '</span>'
